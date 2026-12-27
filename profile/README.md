@@ -18,30 +18,30 @@ Every report we publish is signed and links back to its sources. An outlet's sid
 
 **[Client dashboard](https://alethman.com/#desk)**. Every sector you follow, read across every country you choose. Accounts are issued by Alethman; [see the screens](https://alethman.com/#desk).
 
-<a href="https://alethman.com/#desk"><picture>
+<p><a href="https://alethman.com/#desk"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/dashboard-phone-dark.png">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/dashboard-phone-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/dashboard-dark.png">
   <img src="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/dashboard-light.png" width="100%" alt="Dashboard panel, Where the reporting went: a map of the United States beside the busiest states, California, New York, Texas, Florida and Tennessee">
-</picture></a>
+</picture></a></p>
 
 **[Alethman News](https://news.alethman.com)**. The news, with the record attached. Free to read.
 
-<a href="https://news.alethman.com/articles/anil-menon-and-joshua-kutryk-iss-spacewalk-ends-with-cooling-pump"><picture>
+<p><a href="https://news.alethman.com/articles/anil-menon-and-joshua-kutryk-iss-spacewalk-ends-with-cooling-pump"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/news-phone-dark.png">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/news-phone-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/news-dark.png">
   <img src="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/news-light.png" width="100%" alt="From an Alethman News article on a space station spacewalk: what every report agrees on, what the record shows where accounts differ, and the outlets behind each sentence">
-</picture></a>
+</picture></a></p>
 
 **[HUMANIS](https://humanis.alethman.com)**. Human identity and digital twin verification. A Phase I prototype for DHS SBIR topic DHS271-001.
 
-<a href="https://humanis.alethman.com"><picture>
+<p><a href="https://humanis.alethman.com"><picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/humanis-phone-dark.png">
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/humanis-phone-light.png">
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/humanis-dark.png">
   <img src="https://raw.githubusercontent.com/Alethman-Inc/.github/main/profile/images/humanis-light.png" width="100%" alt="HUMANIS shows three layers separately: Provenance, proven; Presence, attested; Behavior, estimated">
-</picture></a>
+</picture></a></p>
 
 **[The Alethman Blog](https://blog.alethman.com)**: the founders of Alethman, in their own words.
 
