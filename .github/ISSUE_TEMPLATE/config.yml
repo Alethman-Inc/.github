@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security problem
+    url: https://github.com/Alethman-Inc/.github/blob/main/SECURITY.md
+    about: Write to contact@alethman.com, not a public issue.
